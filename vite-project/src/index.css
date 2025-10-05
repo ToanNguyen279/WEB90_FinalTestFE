@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+.limit{
+  padding-left: 150px;
+  padding-right: 150px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.inputModal{
+  border: 1px solid black;
+  width: 100%;
+}
+
+.btn{
+  border: 1px solid black;
+}
+
+.currentPage{
+    background-color: #F5F5F5;
+    color: #FF782D;
+    padding: 5px;
+
+}
+
+
+.hover :hover{
+    background-color: #F5F5F5;
+    color: #FF782D;
+    padding: 5px;
+
+}
